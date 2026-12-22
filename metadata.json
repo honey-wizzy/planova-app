@@ -1,0 +1,6 @@
+{
+  "name": "PLANOVA",
+  "description": "Plan your day. Elevate your life. A personal productivity and life-management SaaS workspace with daily planning, goals, habit streaks, focus timer, interactive calendar, notes, journal, and live analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
